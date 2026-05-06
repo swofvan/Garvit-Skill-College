@@ -1,0 +1,12 @@
+import Navbar from "./Navbar";
+
+function Courses() {
+    return(
+        <div>
+            <Navbar/>
+            Courses
+        </div>
+    )
+}
+
+export default Courses;
